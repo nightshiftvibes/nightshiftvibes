@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="t">
+  <title id="t">nightshiftvibes: a desk by the window at night, looking out over the port of Hamburg</title>
+  <!-- Gentle motion, only for visitors who have not asked for reduced motion. -->
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { animation: twinkle 5s ease-in-out infinite alternate; }
+      .s2 { animation-duration: 7s; animation-delay: -3s; }
+      .s3 { animation-duration: 6s; animation-delay: -5s; }
+      .moonstar { transform-origin: 25px 9px; animation: moonstar 4s ease-in-out infinite alternate; }
+      .wave { animation: sway 7s ease-in-out infinite alternate; }
+      .shine { animation: shimmer 5s ease-in-out infinite alternate; }
+      .sail { animation: sail 120s linear -48s infinite; }
+      .beacon { animation: beacon 4s ease-in-out infinite; }
+      .b2 { animation-delay: -1.6s; }
+      .steam { animation: steam 6s ease-in-out infinite; }
+      .st2 { animation-delay: -3s; }
+      .cursor { animation: blink 1.2s steps(1) infinite; }
+    }
+    @keyframes twinkle { from { opacity: 1; } to { opacity: .25; } }
+    @keyframes moonstar { from { opacity: 1; transform: scale(1); } to { opacity: .55; transform: scale(.86); } }
+    @keyframes sway { from { transform: translateX(-5px); } to { transform: translateX(5px); } }
+    @keyframes shimmer { from { transform: translateX(-3px); opacity: 1; } to { transform: translateX(3px); opacity: .6; } }
+    @keyframes sail { from { transform: translateX(-330px); } to { transform: translateX(420px); } }
+    @keyframes beacon { 0%, 60%, 100% { opacity: .25; } 75% { opacity: 1; } }
+    @keyframes steam { 0% { transform: translateY(5px); opacity: 0; } 40% { opacity: .55; } 100% { transform: translateY(-9px); opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="wall" x2="1" y2=".4"><stop stop-color="#0d1122"/><stop offset="1" stop-color="#1b2140"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1c2150"/><stop offset=".6" stop-color="#4b438f"/><stop offset="1" stop-color="#8571c9"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#514d92"/><stop offset="1" stop-color="#20264d"/></linearGradient>
+    <linearGradient id="moon" x2="0" y2="1"><stop stop-color="#fffaff"/><stop offset="1" stop-color="#c9beff"/></linearGradient>
+    <linearGradient id="cone" x2="0" y2="1"><stop stop-color="#ffd59a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd59a" stop-opacity=".08"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#b7a4ff" stop-opacity=".6"/><stop offset="1" stop-color="#b7a4ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="warm"><stop stop-color="#ffcf8f" stop-opacity=".5"/><stop offset="1" stop-color="#ffcf8f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="screenglow"><stop stop-color="#8f86ff" stop-opacity=".4"/><stop offset="1" stop-color="#8f86ff" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect width="1000" height="320" rx="16"/></clipPath>
+    <clipPath id="pane"><path d="M440 30h520v212H440z"/></clipPath>
+    <pattern id="win" width="11" height="8" patternUnits="userSpaceOnUse"><path stroke="#ffdca8" stroke-width="1.8" d="M2 4h3"/></pattern>
+    <pattern id="glass" width="7" height="7" patternUnits="userSpaceOnUse"><path fill="#3b4388" d="M1 1h5L1 5z"/><path fill="none" stroke="#232757" stroke-width=".8" d="M0 0h7M0 0v7"/></pattern>
+    <pattern id="brick" width="8" height="8" patternUnits="userSpaceOnUse"><path fill="#46345c" d="M2 2h3v3.500H2z"/></pattern>
+    <path id="spark" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z" fill="#f1eeff"/>
+    <g id="crane" stroke="#141a38" fill="none" stroke-linejoin="round">
+      <path stroke-width="4" d="M0 0 13-65H31L48 0M3-17H42M-9-66H84M20-66V-93L29-66"/>
+      <path stroke-width="1.5" d="M-9-66 20-93 83-66M68-66v37M65-29h6"/>
+      <path fill="#141a38" d="M-9-75H9v11H-9z"/>
+    </g>
+    <path id="arc" d="M-5.6 5.6A8 8 0 1 1 5.6 5.6" fill="none" stroke-linecap="round"/>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="320" fill="url(#wall)"/>
+
+    <!-- Outside -->
+    <g clip-path="url(#pane)">
+      <path fill="url(#sky)" d="M440 30h520v160H440z"/>
+      <g fill="#dad5ff">
+        <circle cx="800" cy="96" r="1"/><circle cx="838" cy="82" r="1.2"/><circle cx="566" cy="48" r="1.4"/><circle cx="612" cy="82" r="1"/>
+        <circle cx="655" cy="44" r="1"/><circle cx="640" cy="104" r="1.2"/><circle cx="730" cy="60" r="1.3"/><circle cx="745" cy="106" r="1"/>
+        <circle cx="884" cy="48" r="1.2"/><circle cx="925" cy="92" r="1.3"/><circle cx="944" cy="50" r="1"/><circle cx="792" cy="50" r="1"/>
+      </g>
+      <use class="spark" href="#spark" x="642" y="74"/><use class="spark s2" href="#spark" x="764" y="52"/><use class="spark s3" href="#spark" x="912" y="66"/>
+      <circle cx="497" cy="86" r="48" fill="url(#halo)"/>
+      <!-- Moon and star, same shapes as the profile picture -->
+      <g transform="translate(497 86) scale(1.45) translate(-18 -18)">
+        <path fill="url(#moon)" d="M17 3A15 15 0 1 0 33 21 13 13 0 0 1 17 3Z"/>
+        <path class="moonstar" fill="#f6f2ff" d="m25 2 1.6 5.4L32 9l-5.4 1.6L25 16l-1.6-5.4L18 9l5.4-1.6Z"/>
+      </g>
+      <!-- Far skyline with church spires -->
+      <path fill="#3d3a78" d="M440 194v-20h17v-9l4-24 4 24v9h23v-10h26v8h22v-12l3-24 3 24v12h32v-9h24v11h30v-7h26v-6h32v14h18v-8h40v6h36v-9h30v9h50v-12h34v8h26v24Z"/>
+      <!-- Heinrich Hertz Tower -->
+      <g transform="translate(601 194) scale(.74) translate(-601 -194)">
+      <g fill="#24265a">
+        <path d="M596.5 194 599 92h4l2.5 102ZM600.200 93l.4-37h.8l.4 37Z"/>
+        <path d="M583 126h36l-2 5-8 6h-16l-8-6Zm4-5h28v3h-28z"/>
+        <path d="M592 113h18v2.500h-18zm0-5.500h18v2.500h-18zm1-5.500h16v2.500h-16zm1-5.500h14v2.500h-14z"/>
+      </g>
+      <path stroke="#ffdca8" stroke-width="1.6" stroke-dasharray="2.5 2" d="M586 128.500h30"/>
+      <circle class="beacon" cx="601" cy="56" r="2.4" fill="#ff8f8f"/>
+      </g>
+      <!-- St. Michael's church -->
+      <g transform="translate(664 194) scale(.56 .77) translate(-664 -194)">
+      <g fill="#24265a">
+        <path d="M630 194v-22l5-9h18v31ZM651 194v-41h24v41ZM649 150h28v3.500h-28z"/>
+        <path d="M653 138h3v13h-3zm5.5 0h2.500v13h-2.500zm5.5 0h2.500v13h-2.500zm6 0h3v13h-3zM651 135.500h24v3h-24z"/>
+        <path d="M652.5 136q0-8 7-10.500v-6h7v6q7 2.5 7 10.500ZM658 119.500q1-4 4.300-5l.7-8 .7 8q3.300 1 4.300 5Z"/>
+      </g>
+      <ellipse cx="663" cy="161" rx="4.7" ry="3.4" fill="#ffdca8"/>
+      </g>
+      <!-- Near bank with cranes -->
+      <use href="#crane" transform="translate(708 192) scale(.82)"/>
+      <use href="#crane" transform="translate(950 192) scale(-.9 .9)"/>
+      <circle class="beacon b2" cx="724" cy="115" r="2.2" fill="#ff8f8f"/>
+      <circle class="beacon" cx="932" cy="108" r="2.2" fill="#ff8f8f"/>
+      <path fill="#141a38" d="M440 198v-13h52v-8h44v10h52v-6h60v5h44v-6h58v7h66v-9h50v8h94v12Z"/>
+      <path fill="url(#win)" opacity=".75" d="M494 179h40v8h-40zm156 8h40v7h-40zm168-6h46v9h-46z"/>
+      <!-- Elbphilharmonie -->
+      <g transform="translate(812 197) scale(.86) translate(-816 -197)">
+      <path fill="#2b3069" d="M766 162V106Q779 138 801 129 814 146 833 135 847 145 866 120V162Z"/>
+      <path fill="url(#glass)" d="M766 162V106Q779 138 801 129 814 146 833 135 847 145 866 120V162Z"/>
+      <path fill="none" stroke="#7780c6" stroke-width="1.4" stroke-linejoin="round" d="M766 106Q779 138 801 129 814 146 833 135 847 145 866 120"/>
+      <path fill="#ffdca8" opacity=".9" d="M773 142h4v4h-4zm0 14h4v3h-4zm14-7h4v4h-4zm21 0h4v4h-4zm7 7h4v3h-4zm21-14h4v4h-4zm7 14h4v3h-4zm14-21h4v4h-4zm-63 7h4v4h-4z"/>
+      <path fill="#ffdca8" opacity=".6" d="M768 161.5h96v2h-96z"/>
+      <path fill="#2f2346" d="M766 164h100v33H766z"/>
+      <path fill="url(#brick)" d="M766 164h100v33H766z"/>
+      </g>
+      <path fill="url(#water)" d="M440 195h520v50H440z"/>
+      <g stroke-linecap="round" fill="none">
+        <path class="wave" stroke="#9a94e6" stroke-width="1.8" d="M640 203h50m18 0h22m150 2h52m-280 24h44m170-6h60m-30 8h40"/>
+        <path class="shine" stroke="#c9b4d8" stroke-width="2" opacity=".55" d="M772 203h34m12 0h42m-76 7h52m-66 7h26m12 0h32m-52 7h34m-24 7h20"/>
+      </g>
+      <!-- Container ship -->
+      <g class="sail">
+        <path fill="#0c1128" d="M716 214h104l-9 13h-86Z"/>
+        <path fill="#0c1128" d="M722 197h13v18h-13zm3-6h6v7h-6z"/>
+        <path fill="#554c9c" d="M740 206h15v8h-15zm34 0h15v8h-15zm-17-8h15v8h-15z"/>
+        <path fill="#8a5f6b" d="M757 206h15v8h-15zm17-8h15v8h-15z"/>
+        <path fill="#34587e" d="M740 198h15v8h-15zm51 8h15v8h-15z"/>
+        <path stroke="#ffdca8" stroke-width="2" stroke-dasharray="2.5 2.5" d="M724 201h10"/>
+      </g>
+    </g>
+
+    <!-- Window frame and sill -->
+    <path fill="none" stroke="#2c3361" stroke-width="9" d="M440 30h520v212H440zM700 30v212"/>
+    <path fill="none" stroke="#4a5190" stroke-width="1.5" d="M445 238V35h250v203m10 0V35h250v203"/>
+
+    <!-- Lamp light -->
+    <circle cx="905" cy="232" r="120" fill="url(#warm)"/>
+    <path fill="url(#cone)" d="m874 188 40-6 46 82H838Z"/>
+
+    <!-- Desk -->
+    <path fill="#2a2547" d="M0 262h1000v58H0z"/>
+    <path fill="#4b4070" d="M0 260h1000v4H0z"/>
+    <ellipse cx="898" cy="264" rx="86" ry="5" fill="#ffd59a" opacity=".55"/>
+
+    <!-- Laptop -->
+    <ellipse cx="560" cy="215" rx="150" ry="85" fill="url(#screenglow)"/>
+    <rect x="486" y="164" width="148" height="94" rx="7" fill="#0a0d18" stroke="#6970ad" stroke-width="2"/>
+    <rect x="493" y="171" width="134" height="80" rx="3" fill="#171c3a"/>
+    <g stroke-width="4" stroke-linecap="round" fill="none">
+      <path stroke="#b9a8ff" d="M503 183h22m-12 11h28m-28 33h18m-28 11h8"/>
+      <path stroke="#5fd3e0" d="M533 183h40m-22 11h22m-50 11h32m-16 22h34"/>
+      <path stroke="#ffc98a" d="M582 194h18m-34 11h34m-77 11h26"/>
+    </g>
+    <path class="cursor" fill="#f1eeff" d="M521 233h5v10h-5z"/>
+    <path fill="#8b91c9" d="M468 258h184l-7 7H475Z"/>
+
+    <!-- Mug -->
+    <g fill="none" stroke="#e8e2ff" stroke-width="2.4" stroke-linecap="round">
+      <path class="steam" opacity=".4" d="M686 226q-5-6 0-12t0-12"/>
+      <path class="steam st2" opacity=".25" d="M696 226q-5-6 0-12t0-12"/>
+    </g>
+    <path fill="none" stroke="#d9d3f5" stroke-width="4" d="M703 240h5q6 0 6 6t-6 6h-6"/>
+    <path fill="#d9d3f5" d="M677 233h28v24q0 6-6 6h-16q-6 0-6-6Z"/>
+
+    <!-- iPhone and watch, each showing the nightshift arc -->
+    <g transform="translate(-392)">
+    <g transform="rotate(-6 770 232)">
+      <rect x="753" y="198" width="35" height="66" rx="7" fill="#0a0d18" stroke="#7c83c4" stroke-width="2"/>
+      <rect x="757" y="202" width="27" height="58" rx="4" fill="#232c4a"/>
+      <use href="#arc" x="770.5" y="230" stroke="#f1eeff" stroke-width="2.6"/>
+      <circle cx="770.5" cy="230" r="2.4" fill="#ffc98a"/>
+    </g>
+    <path fill="#3a3f70" d="M806 218h17v44h-17z"/>
+    <path fill="#5a5f98" d="M800 260h29v4h-29z"/>
+    <rect x="801" y="223" width="27" height="29" rx="8" fill="#0a0d18" stroke="#8e94d2" stroke-width="2"/>
+    <g transform="translate(814.5 238) scale(.85)"><use href="#arc" stroke="#5fd3e0" stroke-width="3"/></g>
+    </g>
+
+    <!-- Lamp -->
+    <g fill="none" stroke="#b7b2dc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M952 260 972 200 906 164"/></g>
+    <circle cx="972" cy="200" r="5" fill="#dcd8f5"/>
+    <path fill="#b7b2dc" d="M930 258h44v6h-44z"/>
+    <path fill="#dcd8f5" d="m893 160 16-3q5 8 9 23l-48 8q2-18 23-28Z"/>
+    <path fill="#fff1d4" d="m873 187 42-7q-4 9-20 11t-22-4Z"/>
+
+    <!-- Name -->
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+      <text x="44" y="122" fill="#f4f1ff" font-size="48" font-weight="700" letter-spacing="-1.4">nightshiftvibes</text>
+      <text fill="#b9b2ea" font-size="23"><tspan x="46" y="162">Small, honest apps,</tspan><tspan x="46" y="192">made at night in Hamburg</tspan></text>
+    </g>
+  </g>
+</svg>

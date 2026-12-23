@@ -1,4 +1,4 @@
-# nightshiftvibes
+![nightshiftvibes: small, honest apps, made at night in Hamburg](./header.svg)
 
 I make small, honest apps for iPhone and Apple Watch, at night in Hamburg, and share them with the world.
 
